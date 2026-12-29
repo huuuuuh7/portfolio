@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Кофейня Пар</title><meta name="description" content="Кофейня у дома: меню, предзаказ и самовывоз.">
+<link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+:root{color-scheme:light;--blue:#1f3fd0;--deep:#142a94;--pink:#ffb9cc;--ink:#0f1a4d}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Onest,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2{font-family:Unbounded,system-ui,sans-serif;font-weight:700;line-height:1.1}h1{font-size:clamp(32px,5vw,56px)}h2{font-size:clamp(26px,3.6vw,40px)}
+a{color:inherit}section,header,footer{padding:clamp(44px,6vw,80px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+button,.btn{min-height:46px;border:0;border-radius:12px;padding:10px 22px;font:700 17px Onest,system-ui,sans-serif;cursor:pointer;background:var(--pink);color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+button:hover,.btn:hover{background:#ffa1bb}:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+header{background:var(--blue);color:#fff;padding-block:18px 0;overflow:hidden}nav{display:flex;gap:26px;align-items:center;margin-bottom:20px}nav a{text-decoration:none;padding:10px 0}nav b{font:700 24px Unbounded,sans-serif;margin-right:auto}
+.h{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center}.h p{font-size:20px;margin:20px 0 28px;max-width:28em}.h svg{width:100%;display:block;align-self:end}.h>div{padding-bottom:36px}
+.menu{display:grid;grid-template-columns:1.5fr 1fr;gap:48px;align-items:start}.item{display:grid;grid-template-columns:1fr auto auto;gap:18px;align-items:center;padding:16px 0;border-bottom:1px solid #c9d1f3}.item small{display:block;color:#4c5689;font-size:15px}
+.item strong{white-space:nowrap}.menu h2{margin-bottom:18px}
+#cart{position:sticky;top:20px;background:var(--blue);color:#fff;border-radius:20px;padding:26px}#cart h3{font-size:22px}#lines{margin:14px 0}.line{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:6px 0}.line span:first-child{flex:1}
+.line button{min-height:44px;width:44px;padding:0;background:var(--deep);color:#fff}.sum{display:flex;justify-content:space-between;font-weight:800;font-size:22px;margin-bottom:16px}#cart>button{width:100%}#cart small{display:block;margin-top:12px}
+#about{background:var(--pink)}#about .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}#about h3{font-size:22px;margin-bottom:6px}footer{background:var(--ink);color:#fff}footer p{margin:14px 0 26px;font-size:20px}
+@media(max-width:800px){.h,.menu,#about .in{grid-template-columns:1fr}.h>div{padding-bottom:0}nav a{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}html{scroll-behavior:auto}}
+@keyframes up{50%{transform:translateY(-12px)}}.st{animation:up 4s ease-in-out infinite}
+</style></head><body>
+<header><div class="in"><nav><b>Пар</b><a href="#menu">Меню</a><a href="#about">О кофейне</a><a href="#where">Где мы</a></nav>
+<div class="h"><div><h1>Кофе готов, когда вы подошли</h1><p>Соберите заказ на сайте и заберите его по дороге, без очереди.</p><a class="btn" href="#menu">Собрать заказ</a></div>
+<svg viewBox="0 0 500 460" role="img" aria-label="Чашка кофе"><circle cx="250" cy="290" r="210" fill="#2f52e8"/>
+<g class="st" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round"><path d="M190 150c-30-36 30-58 0-100"/><path d="M250 140c-30-36 30-70 0-116"/><path d="M310 150c-30-36 30-58 0-100"/></g>
+<path d="M370 240h34c70 0 70 116-10 116h-46" fill="none" stroke="#f594ae" stroke-width="30"/><path d="M100 200h290c0 130-44 210-145 210S100 330 100 200z" fill="#ffb9cc"/><path d="M300 200h90c0 130-44 210-145 210 60-30 62-130 55-210z" fill="#f594ae"/>
+<ellipse cx="245" cy="200" rx="145" ry="34" fill="#ffd9e3"/><ellipse cx="245" cy="203" rx="124" ry="25" fill="#5b2f24"/><path d="M245 220c-34-14-46-30-24-32 14-1 20 5 24 9 4-4 10-10 24-9 22 2 10 18-24 32z" fill="#ffe9d2"/>
+<ellipse cx="245" cy="424" rx="200" ry="26" fill="#fff"/><ellipse cx="245" cy="416" rx="110" ry="12" fill="#cfd7fa"/></svg></div></div></header>
+<section id="menu"><div class="in menu"><div><h2>Меню</h2><div id="list"></div></div><aside id="cart"><h3>Ваш заказ</h3><div id="lines" aria-live="polite"></div><div class="sum"><span>Итого</span><span id="sum"></span></div><button id="go">Оформить самовывоз</button><small id="msg" role="status">Демоверсия: заказ никуда не отправляется.</small></aside></div></section>
+<section id="about"><div class="in"><div><h3>Обжарка</h3><p>Берём зерно небольшими партиями и пишем дату обжарки на пачке.</p></div><div><h3>Молоко на выбор</h3><p>Обычное, безлактозное, овсяное или кокосовое.</p></div><div><h3>Своя кружка</h3><p>Приходите со своей кружкой и скажите об этом на кассе: сделаем напиток в неё.</p></div></div></section>
+<footer id="where"><div class="in"><h2>ул. Примерная, 7</h2><p>Каждый день с 8:00 до 22:00</p><small>Учебный проект для портфолио. Кофейня, адрес и цены вымышлены.</small></div></footer>
+<script>{
+const $=i=>document.getElementById(i),M=[['Эспрессо','30 мл',150],['Капучино','250 мл',240],['Латте','350 мл',270],['Раф ванильный','300 мл',310],['Матча на овсяном','300 мл',330],['Круассан','Со сливочным маслом',190],['Чизкейк','Порция 120 г',290]],C={1:1,5:1};
+const rub=n=>n.toLocaleString('ru-RU')+' ₽';
+$('list').innerHTML=M.map(([a,b,c],i)=>`<div class="item"><div><b>${a}</b><small>${b}</small></div><strong>${rub(c)}</strong><button data-a="${i}" aria-label="Добавить: ${a}">+</button></div>`).join('');
+const draw=()=>{const k=Object.keys(C).filter(i=>C[i]);$('lines').innerHTML=k.map(i=>`<div class="line"><span>${M[i][0]}</span><button data-r="${i}" aria-label="Убрать: ${M[i][0]}">−</button><span>${C[i]}</span><button data-a="${i}" aria-label="Добавить: ${M[i][0]}">+</button></div>`).join('')||'Пока пусто. Добавьте что-нибудь из меню.';
+$('sum').textContent=rub(k.reduce((s,i)=>s+C[i]*M[i][2],0));$('go').disabled=!k.length};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a],[data-r]');if(!b)return;const a=b.dataset.a;if(a)C[a]=(C[a]||0)+1;else C[b.dataset.r]--;draw()});
+$('go').addEventListener('click',()=>$('msg').textContent='Готово! На рабочем сайте заказ ушёл бы бариста. Это демоверсия.');draw();
+}</script></body></html>

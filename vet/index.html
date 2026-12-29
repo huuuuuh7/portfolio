@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ветклиника Тёплый нос</title>
+<meta name="description" content="Ветеринарная клиника: приём, прививки, анализы, стоматология. Онлайн-запись.">
+<link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+:root{color-scheme:light;--sun:#ffcf45;--ink:#2a1d3f;--soft:#5d5270;--lil:#e6dcff;--red:#d92f51;--w:#fff}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--w);color:var(--ink);font:500 17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2{font-weight:900;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(36px,6vw,64px)}h2{font-size:clamp(30px,4.4vw,46px)}h3{font-size:21px;font-weight:900;line-height:1.25}
+a{color:inherit}section,header,footer{padding:clamp(48px,7vw,88px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 26px;border:0;border-radius:99px;background:var(--red);color:#fff;font:900 17px Nunito,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#b92141}:focus-visible,input:focus-visible+label{outline:3px solid var(--ink);outline-offset:3px}
+.vh{position:absolute;opacity:0;width:1px;height:1px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--sun);padding:10px max(5vw,16px)}
+nav .in{display:flex;align-items:center;gap:26px}nav a{text-decoration:none;font-weight:700;padding:10px 0}nav a:not(.btn):hover{text-decoration:underline}
+.logo{font-size:22px;font-weight:900!important;margin-right:auto}nav .btn{min-height:44px;padding:8px 20px}
+@media(max-width:760px){nav a:not(.logo):not(.btn){display:none}}
+.hero{background:var(--sun);padding-block:clamp(20px,3vw,40px) 0;overflow:hidden}
+.hero .in{display:grid;grid-template-columns:1fr 1.05fr;gap:24px;align-items:center}
+.hero p{font-size:20px;margin:20px 0 28px;max-width:30em}.hero svg{display:block;width:100%;align-self:end}
+.facts{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:26px;font-weight:700}
+.hero .t{padding-bottom:40px}
+@media(max-width:760px){.hero .in{grid-template-columns:1fr;gap:0}.hero .t{padding-bottom:12px}.hero p{font-size:18px}}
+@keyframes wag{50%{transform:rotate(9deg)}}.tail{animation:wag .9s ease-in-out infinite;transform-origin:520px 430px}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}.eye{animation:blink 5s infinite;transform-box:fill-box;transform-origin:center}
+</style>
+<nav><div class="in"><a class="logo" href="#top">Тёплый нос</a><a href="#prices">Цены</a><a href="#visit">Как проходит приём</a><a href="#contacts">Контакты</a><a class="btn" href="#book">Записаться</a></div></nav>
+<header class="hero" id="top"><div class="in"><div class="t">
+<h1>Лечим бережно, объясняем понятно</h1>
+<p>Ветеринарная клиника для собак, кошек и мелких животных. Стоимость называем до начала лечения.</p>
+<a class="btn" href="#book">Выбрать время приёма</a>
+<div class="facts"><span>Каждый день 9:00–21:00</span><span>Отдельная зона ожидания для кошек</span></div></div>
+<svg viewBox="0 0 600 520" role="img" aria-label="Нарисованные собака и кот">
+<circle cx="310" cy="300" r="270" fill="#ffe08a"/>
+<path class="tail" d="M505 520C590 480 600 400 560 350c-10-13-32-3-27 14 12 45-5 85-50 110z" fill="#4a3a63"/>
+<!-- собака -->
+<path d="M60 540c0-120 60-190 160-190s165 70 165 190z" fill="#fff"/><path d="M285 366c62 28 100 85 100 174h-70c10-70 0-125-30-174z" fill="#efe4f5"/>
+<path d="M118 150c-60-12-98 40-92 118 4 56 40 82 66 58 30-28 34-90 46-130z" fill="#a85a2a"/><path d="M322 150c60-12 98 40 92 118-4 56-40 82-66 58-30-28-34-90-46-130z" fill="#8f4820"/>
+<path d="M220 88c-82 0-122 58-122 140 0 92 50 152 122 152s122-60 122-152c0-82-40-140-122-140z" fill="#fff"/>
+<path d="M220 88c82 0 122 58 122 140 0 22-3 42-8 60-52 6-88-22-92-72-3-42 2-90-22-128z" fill="#c9743a"/>
+<ellipse class="eye" cx="168" cy="215" rx="15" ry="18" fill="#2a1d3f"/><ellipse class="eye" cx="276" cy="215" rx="15" ry="18" fill="#2a1d3f"/><circle cx="173" cy="208" r="5" fill="#fff"/><circle cx="281" cy="208" r="5" fill="#fff"/>
+<path d="M202 325c0 40 40 40 40 0z" fill="#f0708a"/><path d="M222 288v26c-6 18-36 20-48 4M222 314c6 18 36 20 48 4" fill="none" stroke="#2a1d3f" stroke-width="7" stroke-linecap="round"/>
+<path d="M190 262c0-14 14-20 32-20s32 6 32 20-18 30-32 30-32-16-32-30z" fill="#2a1d3f"/><ellipse cx="211" cy="254" rx="9" ry="5" fill="#77698f"/>
+<path d="M128 382c50 34 134 34 184 0l6 28c-56 38-140 38-196 0z" fill="#d92f51"/><circle cx="220" cy="430" r="20" fill="#ffcf45" stroke="#2a1d3f" stroke-width="5"/>
+<!-- кот -->
+<path d="M345 540c-4-90 40-140 105-140s108 50 104 140z" fill="#5a4878"/><path d="M405 540c0-50 14-80 45-80s45 30 45 80z" fill="#e6dcff"/>
+<path d="M362 262l4-88c1-10 11-13 18-6l52 50zM538 262l-4-88c-1-10-11-13-18-6l-52 50z" fill="#5a4878"/><path d="M376 232l3-38 28 28zM524 232l-3-38-28 28z" fill="#f29bb0"/>
+<path d="M450 212c-62 0-98 40-98 98s40 98 98 98 98-40 98-98-36-98-98-98z" fill="#5a4878"/><path d="M500 226c30 16 48 45 48 84 0 58-40 98-98 98 50-26 74-90 50-182z" fill="#4a3a63"/>
+<path d="M450 335c-28 0-46 14-46 34s20 34 46 34 46-14 46-34-18-34-46-34z" fill="#e6dcff"/>
+<ellipse class="eye" cx="412" cy="304" rx="19" ry="21" fill="#ffcf45"/><ellipse class="eye" cx="488" cy="304" rx="19" ry="21" fill="#ffcf45"/><ellipse cx="412" cy="305" rx="7" ry="16" fill="#2a1d3f"/><ellipse cx="488" cy="305" rx="7" ry="16" fill="#2a1d3f"/>
+<path d="M438 340h24l-12 13z" fill="#d92f51"/><path d="M450 353v8c-4 12-20 12-26 4M450 361c4 12 20 12 26 4" fill="none" stroke="#2a1d3f" stroke-width="5" stroke-linecap="round"/>
+<path d="M398 360l-56-10M398 374l-54 10M502 360l56-10M502 374l54 10" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+</svg></div></header>
+
+<style>
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 18px}.tabs label,.pick label{display:inline-flex;align-items:center;min-height:46px;padding:8px 20px;border-radius:99px;background:var(--lil);font-weight:700;cursor:pointer}
+input:checked+label{background:var(--ink)!important;color:#fff}
+#list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px}.row{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:18px 0;border-bottom:2px solid var(--lil)}
+.row small{display:block;color:var(--soft);font-size:15px}.row strong{font-size:21px;font-weight:900;white-space:nowrap}
+.note{color:var(--soft);font-size:15px;margin-top:18px}@media(max-width:700px){#list{grid-template-columns:1fr}}
+</style>
+<section id="prices"><div class="in"><h2>Услуги и цены</h2><div class="tabs" id="tabs"></div><div id="list" aria-live="polite"></div>
+<p class="note">Цены указаны для примера. Итоговую сумму врач называет после осмотра и до начала процедур.</p></div></section>
+
+<style>
+#visit{background:var(--ink);color:#fff}#visit ol{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+#visit li{border-top:5px solid var(--sun);padding-top:18px}#visit p{color:#d9cfee;margin-top:8px}
+@media(max-width:860px){#visit ol{grid-template-columns:1fr 1fr}}@media(max-width:480px){#visit ol{grid-template-columns:1fr}}
+</style>
+<section id="visit"><div class="in"><h2>Как проходит приём</h2><ol>
+<li><h3>Знакомимся</h3><p>Даём питомцу привыкнуть и расспрашиваем вас о жалобах, питании и прививках.</p></li>
+<li><h3>Осматриваем</h3><p>Врач проводит осмотр при вас и сразу рассказывает, что видит.</p></li>
+<li><h3>Согласуем план</h3><p>Объясняем, какие анализы нужны и зачем. Называем полную стоимость.</p></li>
+<li><h3>Отдаём назначения</h3><p>Вы получаете понятный список: что давать, сколько дней и когда вернуться.</p></li></ol></div></section>
+
+<style>
+#book{background:var(--lil)}#book .in{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}#book .lead{margin-top:16px}
+form{background:#fff;border-radius:28px;padding:clamp(20px,3vw,36px);display:grid;gap:22px}fieldset{border:0;margin:0;padding:0}legend,.f>label{font-weight:900;padding:0;margin-bottom:10px;display:block}
+.pick{display:flex;flex-wrap:wrap;gap:8px}.pick label{padding:8px 16px}.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.f input,.f select{width:100%;min-height:50px;border:2px solid #b9aad8;border-radius:14px;padding:8px 14px;font:500 17px Nunito,system-ui,sans-serif;color:var(--ink);background:#fff}
+#msg{font-weight:700}#msg:empty{display:none}#msg.bad{color:#b01638}#msg.ok{background:var(--sun);padding:16px 20px;border-radius:16px}
+@media(max-width:860px){#book .in{grid-template-columns:1fr;gap:28px}}@media(max-width:480px){.two{grid-template-columns:1fr}}
+</style>
+<section id="book"><div class="in"><div><h2>Запись на приём</h2><p class="lead">Выберите удобное время. Администратор перезвонит, подтвердит запись и подскажет, как подготовить питомца.</p>
+<p class="lead"><b>Состояние резко ухудшилось?</b> Не ждите ответа на заявку, звоните: +7 (000) 555-01-23.</p></div>
+<form id="form" novalidate>
+<fieldset><legend>Кто ваш питомец</legend><div class="pick" id="pets"></div></fieldset>
+<div class="f"><label for="service">Услуга</label><select id="service"></select></div>
+<fieldset><legend>День</legend><div class="pick" id="days"></div></fieldset>
+<fieldset><legend>Время</legend><div class="pick" id="times"></div></fieldset>
+<div class="two"><div class="f"><label for="name">Ваше имя</label><input id="name" autocomplete="name"></div><div class="f"><label for="phone">Телефон</label><input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7"></div></div>
+<button class="btn">Записаться</button><div id="msg" role="status"></div><small>Демоверсия: заявка никуда не отправляется.</small></form></div></section>
+
+<style>
+details{border-bottom:2px solid var(--lil)}summary{cursor:pointer;font-weight:900;font-size:20px;padding:20px 0}details p{padding:0 0 22px;max-width:44em;color:var(--soft)}
+#faq .in{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px}@media(max-width:860px){#faq .in{grid-template-columns:1fr;gap:16px}}
+footer{background:var(--sun)}footer .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin:30px 0 40px}footer b{display:block;font-weight:900}footer .big{font-size:22px;font-weight:900}
+@media(max-width:700px){footer .g{grid-template-columns:1fr}}
+</style>
+<section id="faq"><div class="in"><h2>Частые вопросы</h2><div>
+<details open><summary>Что взять с собой?</summary><p>Ветеринарный паспорт, результаты прошлых анализов и список лекарств, которые питомец принимает сейчас.</p></details>
+<details><summary>Как привезти кошку без стресса?</summary><p>Поставьте переноску дома за пару дней, положите внутрь знакомый плед, а в дороге накройте её лёгкой тканью.</p></details>
+<details><summary>Можно ли прийти без записи?</summary><p>Да, но сначала примем тех, кто записан. Животных в тяжёлом состоянии принимаем вне очереди.</p></details></div></div></section>
+<footer id="contacts"><div class="in"><h2>Ждём вас и вашего питомца</h2><div class="g"><div><b>Телефон</b><a class="big" href="tel:+70005550123">+7 (000) 555-01-23</a></div><div><b>Адрес</b><span class="big">ул. Примерная, 12</span></div><div><b>Часы работы</b><span class="big">Ежедневно 9:00–21:00</span></div></div>
+<small>Учебный проект для портфолио. Клиника, адрес, телефон и цены вымышлены.</small></div></footer>
+
+<script>{
+const $=i=>document.getElementById(i);
+const P={'Собака':[['Первичный приём','Осмотр и план лечения',1500],['Комплексная прививка','С осмотром перед вакцинацией',2200],['Общий анализ крови','Взятие крови включено',1300],['УЗИ брюшной полости','Врач объяснит результат',2400],['Чистка зубов','Без стоимости наркоза',4500],['Стрижка когтей','Без записи к врачу',500]],
+'Кошка':[['Первичный приём','Осмотр и план лечения',1400],['Комплексная прививка','С осмотром перед вакцинацией',1900],['Общий анализ крови','Взятие крови включено',1300],['УЗИ брюшной полости','Врач объяснит результат',2200],['Чистка зубов','Без стоимости наркоза',3800],['Стрижка когтей','Без записи к врачу',400]],
+'Кролик или грызун':[['Первичный приём','Осмотр и план лечения',1300],['Прививка кролику','С осмотром перед вакцинацией',1600],['Подрезка зубов','После осмотра врача',1500],['Стрижка когтей','Без записи к врачу',400]]};
+const kinds=Object.keys(P);
+const radios=(n,a)=>a.map((x,i)=>`<span><input class="vh" type="radio" name="${n}" id="${n}${i}" value="${x}"${i?'':' checked'}><label for="${n}${i}">${x}</label></span>`).join('');
+const val=n=>document.querySelector(`input[name=${n}]:checked`).value;
+$('tabs').innerHTML=radios('tab',kinds);$('pets').innerHTML=radios('pet',kinds);
+const list=()=>$('list').innerHTML=P[val('tab')].map(([a,b,c])=>`<div class="row"><div><h3>${a}</h3><small>${b}</small></div><strong>${c.toLocaleString('ru-RU')} ₽</strong></div>`).join('');
+const serv=()=>$('service').innerHTML=P[val('pet')].map(x=>`<option>${x[0]}</option>`).join('');
+$('tabs').addEventListener('change',list);$('pets').addEventListener('change',serv);list();serv();
+const now=new Date();
+$('days').innerHTML=radios('day',[1,2,3,4,5].map(n=>new Date(now.getFullYear(),now.getMonth(),now.getDate()+n).toLocaleDateString('ru-RU',{weekday:'short',day:'numeric',month:'short'})));
+$('times').innerHTML=radios('time',['9:30','11:00','13:30','16:00','18:30','20:00']);
+$('form').addEventListener('submit',e=>{e.preventDefault();const m=$('msg'),d=$('phone').value.replace(/\D/g,''),n=$('name').value.trim();
+const bad=!n?['name','Напишите, как к вам обращаться.']:d.length!==11&&d.length!==10?['phone','Проверьте телефон: нужно 10 цифр после +7.']:0;
+if(bad){m.className='bad';m.textContent=bad[1];$(bad[0]).focus();return}
+m.className='ok';m.textContent=`${n}, вот ваша запись: ${$('service').value.toLowerCase()}, ${val('day')} в ${val('time')}. На рабочем сайте заявка ушла бы администратору.`;$('name').value=$('phone').value=''});
+}</script>
+</body></html>
