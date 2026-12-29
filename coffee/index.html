@@ -1,41 +1,69 @@
 <!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Кофейня Пар</title><meta name="description" content="Кофейня у дома: меню, предзаказ и самовывоз.">
-<link rel="stylesheet" href="../fonts/fonts.css">
+<title>Кофейня Пар</title><meta name="description" content="Кофейня у дома: меню с фотографиями, предзаказ и самовывоз.">
+<link rel="preconnect" href="https://images.unsplash.com"><link rel="stylesheet" href="../fonts/fonts.css">
 <style>
-:root{color-scheme:light;--blue:#1f3fd0;--deep:#142a94;--pink:#ffb9cc;--ink:#0f1a4d}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Onest,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,p{margin:0}h1,h2{font-family:Unbounded,system-ui,sans-serif;font-weight:700;line-height:1.1}h1{font-size:clamp(32px,5vw,56px)}h2{font-size:clamp(26px,3.6vw,40px)}
-a{color:inherit}section,header,footer{padding:clamp(44px,6vw,80px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
-button,.btn{min-height:46px;border:0;border-radius:12px;padding:10px 22px;font:700 17px Onest,system-ui,sans-serif;cursor:pointer;background:var(--pink);color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
-button:hover,.btn:hover{background:#ffa1bb}:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
-header{background:var(--blue);color:#fff;padding-block:18px 0;overflow:hidden}nav{display:flex;gap:26px;align-items:center;margin-bottom:20px}nav a{text-decoration:none;padding:10px 0}nav b{font:700 24px Unbounded,sans-serif;margin-right:auto}
-.h{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center}.h p{font-size:20px;margin:20px 0 28px;max-width:28em}.h svg{width:100%;display:block;align-self:end}.h>div{padding-bottom:36px}
-.menu{display:grid;grid-template-columns:1.5fr 1fr;gap:48px;align-items:start}.item{display:grid;grid-template-columns:1fr auto auto;gap:18px;align-items:center;padding:16px 0;border-bottom:1px solid #c9d1f3}.item small{display:block;color:#4c5689;font-size:15px}
-.item strong{white-space:nowrap}.menu h2{margin-bottom:18px}
-#cart{position:sticky;top:20px;background:var(--blue);color:#fff;border-radius:20px;padding:26px}#cart h3{font-size:22px}#lines{margin:14px 0}.line{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:6px 0}.line span:first-child{flex:1}
-.line button{min-height:44px;width:44px;padding:0;background:var(--deep);color:#fff}.sum{display:flex;justify-content:space-between;font-weight:800;font-size:22px;margin-bottom:16px}#cart>button{width:100%}#cart small{display:block;margin-top:12px}
-#about{background:var(--pink)}#about .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}#about h3{font-size:22px;margin-bottom:6px}footer{background:var(--ink);color:#fff}footer p{margin:14px 0 26px;font-size:20px}
-@media(max-width:800px){.h,.menu,#about .in{grid-template-columns:1fr}.h>div{padding-bottom:0}nav a{display:none}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}html{scroll-behavior:auto}}
-@keyframes up{50%{transform:translateY(-12px)}}.st{animation:up 4s ease-in-out infinite}
+:root{color-scheme:dark;--bg:#17110f;--up:#261d19;--milk:#f7efe8;--dim:#c9b9ae;--mat:#c3d96b}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--milk);font:17px/1.6 Onest,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2{font-family:Prata,Georgia,serif;font-weight:400;line-height:1.1;text-wrap:balance}h1{font-size:clamp(38px,6.4vw,78px)}h2{font-size:clamp(30px,4.4vw,52px)}
+a{color:inherit}img{display:block;width:100%;height:100%;object-fit:cover;background:var(--up);font-size:14px}
+.p{padding:clamp(52px,7vw,96px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+button,.btn{min-height:48px;border:0;border-radius:99px;padding:10px 26px;font:700 17px Onest,system-ui,sans-serif;cursor:pointer;background:var(--mat);color:#1b2006;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+button:hover,.btn:hover{background:#d5e98a}:focus-visible{outline:3px solid var(--milk);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+header{position:relative;min-height:min(92vh,820px);display:flex;flex-direction:column;justify-content:space-between;padding:20px max(5vw,16px) clamp(36px,6vw,72px)}
+header>img{position:absolute;inset:0;object-position:60% 60%}header::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(23,17,15,.86),rgba(23,17,15,.25) 75%),linear-gradient(0deg,var(--bg),transparent 35%)}
+nav,.t{position:relative;z-index:2;width:100%;max-width:1240px;margin-inline:auto}nav{display:flex;gap:28px;align-items:center}nav b{font:400 30px Prata,serif;margin-right:auto}nav a{text-decoration:none;padding:12px 0}nav a:hover{text-decoration:underline}
+.t p{font-size:20px;max-width:27em;margin:22px 0 30px}.t h1{max-width:10em}
+@media(max-width:560px){nav{gap:18px}nav a:nth-of-type(2){display:none}}
+
+.top{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:end;margin-bottom:32px}.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{background:var(--up);color:var(--milk);font-weight:500;padding:8px 20px}.tabs button[aria-pressed=true]{background:var(--milk);color:var(--bg)}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:32px 20px}
+.card .ph{aspect-ratio:4/5;border-radius:18px;overflow:hidden}.card img{transition:transform .5s}.card:hover img{transform:scale(1.04)}
+.card .r{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px}.card h3{font-size:20px;line-height:1.25}.card small{color:var(--dim);font-size:15px}.card button{flex:none;padding:8px 18px}
+@media(max-width:600px){#list{grid-template-columns:1fr 1fr;gap:26px 12px}.card .r{flex-direction:column;align-items:stretch}.card h3{font-size:18px}}
+
+#about{display:grid;grid-template-columns:1fr 1fr;background:var(--up)}#about>img{min-height:420px;max-height:680px}#about .x{padding:clamp(36px,6vw,88px);align-self:center}#about h3{margin-top:26px;font-size:20px}#about p{color:var(--dim);max-width:32em}
+@media(max-width:800px){#about{grid-template-columns:1fr}#about>img{min-height:0;height:300px}#about .x{padding-inline:max(5vw,16px)}}
+footer{padding-bottom:130px!important}footer p{font-size:20px;margin:16px 0 30px}footer small{color:var(--dim)}
+
+#bar{position:fixed;z-index:5;left:50%;transform:translateX(-50%);bottom:16px;width:min(560px,calc(100vw - 32px));display:flex;justify-content:space-between;align-items:center;background:var(--milk);color:var(--bg);border-radius:99px;padding:8px 8px 8px 26px;font-weight:700;box-shadow:0 8px 30px #000a}#bar[hidden]{display:none}
+dialog{width:min(480px,calc(100vw - 32px));border:0;border-radius:24px;padding:28px;background:var(--milk);color:var(--bg)}dialog::backdrop{background:#000b}dialog h2{font-size:32px}
+.line{display:grid;grid-template-columns:1fr 44px 24px 44px;gap:8px;align-items:center;text-align:center;padding:8px 0;border-bottom:1px solid #dccfc4}.line span:first-child{text-align:left}.line button{min-height:44px;padding:0;background:#e6dace;color:var(--bg)}
+.sum{display:flex;justify-content:space-between;font-size:22px;font-weight:700;margin:20px 0}#go{width:100%}#close{width:100%;margin-top:8px;background:none;color:var(--bg)}#msg{display:block;margin-top:12px}
 </style></head><body>
-<header><div class="in"><nav><b>Пар</b><a href="#menu">Меню</a><a href="#about">О кофейне</a><a href="#where">Где мы</a></nav>
-<div class="h"><div><h1>Кофе готов, когда вы подошли</h1><p>Соберите заказ на сайте и заберите его по дороге, без очереди.</p><a class="btn" href="#menu">Собрать заказ</a></div>
-<svg viewBox="0 0 500 460" role="img" aria-label="Чашка кофе"><circle cx="250" cy="290" r="210" fill="#2f52e8"/>
-<g class="st" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round"><path d="M190 150c-30-36 30-58 0-100"/><path d="M250 140c-30-36 30-70 0-116"/><path d="M310 150c-30-36 30-58 0-100"/></g>
-<path d="M370 240h34c70 0 70 116-10 116h-46" fill="none" stroke="#f594ae" stroke-width="30"/><path d="M100 200h290c0 130-44 210-145 210S100 330 100 200z" fill="#ffb9cc"/><path d="M300 200h90c0 130-44 210-145 210 60-30 62-130 55-210z" fill="#f594ae"/>
-<ellipse cx="245" cy="200" rx="145" ry="34" fill="#ffd9e3"/><ellipse cx="245" cy="203" rx="124" ry="25" fill="#5b2f24"/><path d="M245 220c-34-14-46-30-24-32 14-1 20 5 24 9 4-4 10-10 24-9 22 2 10 18-24 32z" fill="#ffe9d2"/>
-<ellipse cx="245" cy="424" rx="200" ry="26" fill="#fff"/><ellipse cx="245" cy="416" rx="110" ry="12" fill="#cfd7fa"/></svg></div></div></header>
-<section id="menu"><div class="in menu"><div><h2>Меню</h2><div id="list"></div></div><aside id="cart"><h3>Ваш заказ</h3><div id="lines" aria-live="polite"></div><div class="sum"><span>Итого</span><span id="sum"></span></div><button id="go">Оформить самовывоз</button><small id="msg" role="status">Демоверсия: заказ никуда не отправляется.</small></aside></div></section>
-<section id="about"><div class="in"><div><h3>Обжарка</h3><p>Берём зерно небольшими партиями и пишем дату обжарки на пачке.</p></div><div><h3>Молоко на выбор</h3><p>Обычное, безлактозное, овсяное или кокосовое.</p></div><div><h3>Своя кружка</h3><p>Приходите со своей кружкой и скажите об этом на кассе: сделаем напиток в неё.</p></div></div></section>
-<footer id="where"><div class="in"><h2>ул. Примерная, 7</h2><p>Каждый день с 8:00 до 22:00</p><small>Учебный проект для портфолио. Кофейня, адрес и цены вымышлены.</small></div></footer>
+<header><img src="https://images.unsplash.com/photo-1506372023823-741c83b836fe?auto=format&fit=crop&w=1800&q=75" alt="Чашка капучино с рисунком на пенке" fetchpriority="high">
+<nav><b>Пар</b><a href="#menu">Меню</a><a href="#about">О кофейне</a><a href="#where">Адрес</a></nav>
+<div class="t"><h1>Кофе готов, когда вы подошли</h1><p>Соберите заказ на сайте и заберите его по дороге, без очереди.</p><a class="btn" href="#menu">Выбрать в меню</a></div></header>
+<section class="p" id="menu"><div class="in"><div class="top"><h2>Меню</h2><div class="tabs" id="tabs"></div></div><div id="list"></div></div></section>
+<section id="about"><img loading="lazy" src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=1100&q=75" alt="Барная стойка с кофемолками"><div class="x"><h2>Маленькая кофейня рядом с домом</h2>
+<h3>Свежая обжарка</h3><p>Берём зерно небольшими партиями и пишем дату обжарки на пачке.</p><h3>Молоко на выбор</h3><p>Обычное, безлактозное, овсяное или кокосовое.</p><h3>Своя кружка</h3><p>Приходите со своей: сделаем напиток прямо в неё.</p></div></section>
+<footer class="p" id="where"><div class="in"><h2>ул. Примерная, 7</h2><p>Каждый день с 8:00 до 22:00</p><small>Учебный проект для портфолио. Кофейня, адрес и цены вымышлены. Фотографии: <a href="https://unsplash.com/license">Unsplash</a>.</small></div></footer>
+<div id="bar" hidden><span id="info" aria-live="polite"></span><button id="open">Открыть заказ</button></div>
+<dialog id="dlg" aria-labelledby="dh"><h2 id="dh">Ваш заказ</h2><div id="lines"></div><div class="sum"><span>Итого</span><span id="sum"></span></div><button id="go">Оформить самовывоз</button><button id="close">Вернуться в меню</button><small id="msg" role="status"></small></dialog>
 <script>{
-const $=i=>document.getElementById(i),M=[['Эспрессо','30 мл',150],['Капучино','250 мл',240],['Латте','350 мл',270],['Раф ванильный','300 мл',310],['Матча на овсяном','300 мл',330],['Круассан','Со сливочным маслом',190],['Чизкейк','Порция 120 г',290]],C={1:1,5:1};
-const rub=n=>n.toLocaleString('ru-RU')+' ₽';
-$('list').innerHTML=M.map(([a,b,c],i)=>`<div class="item"><div><b>${a}</b><small>${b}</small></div><strong>${rub(c)}</strong><button data-a="${i}" aria-label="Добавить: ${a}">+</button></div>`).join('');
-const draw=()=>{const k=Object.keys(C).filter(i=>C[i]);$('lines').innerHTML=k.map(i=>`<div class="line"><span>${M[i][0]}</span><button data-r="${i}" aria-label="Убрать: ${M[i][0]}">−</button><span>${C[i]}</span><button data-a="${i}" aria-label="Добавить: ${M[i][0]}">+</button></div>`).join('')||'Пока пусто. Добавьте что-нибудь из меню.';
-$('sum').textContent=rub(k.reduce((s,i)=>s+C[i]*M[i][2],0));$('go').disabled=!k.length};
-document.addEventListener('click',e=>{const b=e.target.closest('[data-a],[data-r]');if(!b)return;const a=b.dataset.a;if(a)C[a]=(C[a]||0)+1;else C[b.dataset.r]--;draw()});
-$('go').addEventListener('click',()=>$('msg').textContent='Готово! На рабочем сайте заказ ушёл бы бариста. Это демоверсия.');draw();
+const $=i=>document.getElementById(i);
+// Название, объём, цена, раздел, фото. Чтобы поменять меню, правьте только этот список.
+const M=[
+['Капучино','250 мл',240,'Кофе','1572442388796-11668a67e53d'],
+['Эспрессо','30 мл',150,'Кофе','1510591509098-f4fdc6d0ff04'],
+['Латте','350 мл',270,'Кофе','1570968915860-54d5c301fa9f'],
+['Раф ванильный','300 мл',310,'Кофе','1567041460039-3df7d3d6d440'],
+['Матча латте','300 мл',330,'Без кофе','1515823064-d6e0c04616a7'],
+['Круассан','Со сливочным маслом',190,'Десерты','1633998908137-d50f3d02e498'],
+['Чизкейк','Порция 120 г',290,'Десерты','1524351199678-941a58a3df50']];
+const C={},T=['Всё','Кофе','Без кофе','Десерты'];let tab=T[0];
+const rub=n=>n.toLocaleString('ru-RU')+' ₽',pic=(p,w)=>`https://images.unsplash.com/photo-${p}?auto=format&fit=crop&w=${w}&h=${w*1.25}&q=70`;
+const menu=()=>{$('tabs').innerHTML=T.map(t=>`<button data-t="${t}" aria-pressed="${t===tab}">${t}</button>`).join('');
+$('list').innerHTML=M.map(([a,b,c,d,p],i)=>tab!==T[0]&&d!==tab?'':`<article class="card"><div class="ph"><img loading="lazy" src="${pic(p,400)}" srcset="${pic(p,400)} 400w,${pic(p,800)} 800w" sizes="(max-width:600px) 50vw,300px" alt="${a}"></div><div class="r"><div><h3>${a}</h3><small>${b}</small></div><button data-a="${i}" aria-label="Добавить: ${a}, ${rub(c)}">${rub(c)}</button></div></article>`).join('')};
+const cart=()=>{const k=Object.keys(C).filter(i=>C[i]),n=k.reduce((s,i)=>s+C[i],0),s=rub(k.reduce((s,i)=>s+C[i]*M[i][2],0));
+$('bar').hidden=!n;$('info').textContent=`В заказе ${n} шт. на ${s}`;$('sum').textContent=s;$('go').disabled=!n;$('msg').textContent='Демоверсия: заказ никуда не отправляется.';
+$('lines').innerHTML=k.map(i=>`<div class="line"><span>${M[i][0]}</span><button data-r="${i}" aria-label="Убрать: ${M[i][0]}">−</button><span>${C[i]}</span><button data-a="${i}" aria-label="Добавить: ${M[i][0]}">+</button></div>`).join('');if(!n&&$('dlg').open)$('dlg').close()};
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const{a,r,t}=b.dataset;if(t){tab=t;menu();document.querySelector('[data-t][aria-pressed=true]').focus()}if(a){C[a]=(C[a]||0)+1;cart()}if(r){C[r]--;cart()}});
+$('open').onclick=()=>$('dlg').showModal();$('close').onclick=()=>$('dlg').close();
+$('go').onclick=()=>$('msg').textContent='Готово! На рабочем сайте заказ ушёл бы бариста.';
+menu();cart();
 }</script></body></html>
